@@ -1,0 +1,21 @@
+{
+  "name": "PC Guardian",
+  "short_name": "組機守護者",
+  "description": "從選購到維護，全程陪伴的電腦 DIY 智能助手",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
